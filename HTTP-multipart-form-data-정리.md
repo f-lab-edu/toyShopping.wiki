@@ -36,3 +36,7 @@
 <form id="frm" enctype="multipart/form-data">
 </form>
 ```
+<참고자료>
+- https://hahahoho5915.tistory.com/62
+- https://soooprmx.com/multipart-form-data-%ed%83%80%ec%9e%85%ec%9d%98-http-%eb%a9%94%ec%8b%9c%ec%a7%80-%ea%b5%ac%ec%84%b1-%eb%b0%a9%eb%b2%95/
+- https://www.inflearn.com/course/http-%EC%9B%B9-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC
