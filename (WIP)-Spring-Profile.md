@@ -48,5 +48,20 @@ env.setActiveProfiles("someProfile");
 -Dspring.profiles.active=dev
 ```
 
+**3. Active Profiles 가져오기**
+- Spring의 Active profile은 Bean 활성화/비활성화하기 위한 @Profile annotation으로 동작한다.
+- 프로그래밍 방법으로는 **Environment**와 **spring.profiles.active**를 사용하는 두 가지 방법이 있다.
 
+**3.1. Using Environment**
+```
+public class ProfileManager {
+    @Autowired
+    private Environment environment;
 
+    public void getActiveProfiles() {
+        for (String profileName : environment.getActiveProfiles()) {
+            System.out.println("Currently active profile - " + profileName);
+        }
+    }
+}
+```
