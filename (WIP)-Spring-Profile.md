@@ -90,4 +90,4 @@ public class ProfileManager {
     }
 }
 ```
-- 출처 : https://www.baeldung.com/spring-profiles#the-default-profile
+- 출처 : https://www.baeldung.com/spring-profiles
