@@ -65,3 +65,28 @@ public class ProfileManager {
     }
 }
 ```
+**3.2. spring.profiles.active 사용**
+- spring.profiles.active 속성을 주입하여 프로필에 접근할 수 있다.
+```
+@Value("${spring.profiles.active}")
+private String activeProfile;
+```
+- activeProfile 변수에는 **현재 활성화된 프로필의 이름이 포함되며** 여러 개가 있는 경우 쉼표로 구분된 이름이 포함된다.
+- 활성화된 프로필이 없으면 IllegalArgumentException이 발생한다. 이를 방지하기 위해 기본값을 정의할 수 있다.
+```
+@Value("${spring.profiles.active:}")
+private String activeProfile;
+```
+- 활성화된 프로필이 없으면 activeProfile에 빈 문자열만 포함된다.
+```
+public class ProfileManager {
+    @Value("${spring.profiles.active:}")
+    private String activeProfiles;
+
+    public String getActiveProfiles() {
+        for (String profileName : activeProfiles.split(",")) {
+            System.out.println("Currently active profile - " + profileName);
+        }
+    }
+}
+```
