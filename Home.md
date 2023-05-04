@@ -6,7 +6,7 @@
 
 ## 2. API
 - API 구현하면서 공부한 내용 및 오류를 정리
-> 상품등록 API<br>
+> <a href="https://github.com/f-lab-edu/toyShopping/wiki/%EC%83%81%ED%92%88%EB%93%B1%EB%A1%9D-API">상품등록 API</a><br>
  상품조회 API<br>
  회원관리 API<br>
  카테고리등록 API<br>
