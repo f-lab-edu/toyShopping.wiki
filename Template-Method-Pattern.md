@@ -134,4 +134,6 @@ public class Main {
 - **전략** 패턴은 합성을 기반으로 한다. 객체 행동의 일부분들을 이러한 행동에 해당하는 다양한 전략들을 제공하여 변경할 수 있다.
   - 전략패턴은 객체 수준에서 작동하므로 런타임에 행동들을 전환할 수 있다.
 
-- 참고자료 : [디자인패턴에뛰어들다](https://refactoring.guru/ko/design-patterns/book), Java 언어로 배우는 디자인 패턴 입문
+- 참고자료
+  - [디자인패턴에뛰어들다](https://refactoring.guru/ko/design-patterns/book)
+  - Java 언어로 배우는 디자인 패턴 입문
