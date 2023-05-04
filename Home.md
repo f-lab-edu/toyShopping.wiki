@@ -1,12 +1,13 @@
 # DONGHO SHOP Project
 ## 1. 소개
-- 쇼핑몰 프로젝트를 만들면서 API 기능들과 API 기능을 구현하면서 공부했던 내용을 정리한 Wiki 페이지입니다.
+- 쇼핑몰 프로젝트를 만들면서 API 기능들과 API 기능을 구현하면서 공부했던 내용을 정리한 Wiki 페이지
 
 ***
 
 ## 2. API
-- 상품등록 API
-- 상품조회 API
-- 회원관리 API
-- 카테고리등록 API
-- login API
+- API 구현하면서 공부한 내용 및 오류를 정리
+> 상품등록 API<br>
+ 상품조회 API<br>
+ 회원관리 API<br>
+ 카테고리등록 API<br>
+ login API<br>
