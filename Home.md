@@ -11,4 +11,4 @@
  회원관리 API<br>
  카테고리등록 API<br>
  login API<br>
- <a href="https://github.com/f-lab-edu/toyShopping/wiki/%EC%83%81%ED%92%88%EC%A1%B0%ED%9A%8C-API">입력값 검증 API</a><br>
+ <a href="https://github.com/f-lab-edu/toyShopping/wiki/%EC%9E%85%EB%A0%A5%EA%B0%92-%EA%B2%80%EC%A6%9D-API">입력값 검증 API</a><br>
