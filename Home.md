@@ -11,3 +11,4 @@
  회원관리 API<br>
  카테고리등록 API<br>
  login API<br>
+ 입력값 검증 API<br>
